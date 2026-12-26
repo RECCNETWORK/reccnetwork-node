@@ -1,0 +1,7 @@
+RECCNETWORK — Aviso de derechos de autor
+
+Salvo que un archivo indique expresamente otra licencia, el contenido original de este repositorio es propiedad de RECCNETWORK y se reserva todos los derechos. La disponibilidad pública permite consultar y descargar los archivos publicados para verificar su integridad, pero no concede por sí misma derechos generales de modificación, reproducción, redistribución, sublicenciamiento o comercialización.
+
+El archivo WASM del runtime se publica como artefacto de distribución de RECCNETWORK para identificación y verificación. Su publicación no concede permisos adicionales sobre el código fuente ni modifica las licencias aplicables a componentes de terceros incorporados en el software. Para obtener permisos adicionales se requiere autorización escrita de RECCNETWORK.
+
+Los avisos y licencias específicos de componentes de terceros prevalecen para esos componentes. La ausencia de una licencia específica no amplía los derechos de uso.

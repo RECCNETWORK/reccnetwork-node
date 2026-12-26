@@ -1,0 +1,7 @@
+Network: RECCNETWORK mainnet
+Method: chain_getBlockHash([0])
+Public RPC queried: https://substrate.reccnetwork.com
+Observed: 2026-12-26 UTC
+Genesis block hash: 0xb2fcd91f3a771dfe516305a6550b2d057df5e5a044c496c2fe9179881271cf6d
+
+This value identifies the genesis block returned by the public RPC at the time of observation. Verify it against an independently trusted RECCNETWORK RPC before relying on a chain spec.
