@@ -1,13 +1,25 @@
 # Instalación del nodo
 
-## Estado actual
+## Linux x86_64
 
-No hay en este repositorio un ejecutable oficial del nodo, una versión compatible del cliente ni un chain spec verificado para instalar mainnet. Por tanto, este documento no ofrece comandos de instalación que puedan confundirse con un procedimiento operativo aprobado.
+Descarga `reccnetwork-node-linux-x86_64` y `checksums.sha256` desde el release oficial `v1.1.0`. Comprueba el checksum antes de ejecutar:
 
-El archivo WASM V109 publicado es el runtime de la cadena; no ejecuta un nodo por sí solo. No lo copies al lugar del binario del cliente ni lo uses como argumento de arranque.
+```sh
+sha256sum -c checksums.sha256
+chmod +x reccnetwork-node-linux-x86_64
+./reccnetwork-node-linux-x86_64 --version
+```
 
-## Antes de operar un nodo
+El chain spec raw publicado es `chainspec/mainnet/reccnetwork-mainnet-v110.raw.json`; su génesis coincide con la red pública. Conserva el archivo en una ruta protegida e indica esa ruta al cliente con `--chain`.
 
-Espera a que un release futuro publique el ejecutable por plataforma, su versión, SHA-256, chain spec oficial con hash de génesis coincidente, requisitos de sistema y comandos de instalación probados. Descarga artefactos únicamente desde este repositorio oficial y comprueba los checksums publicados.
+## P2P
 
-No uses configuraciones, claves, seeds, archivos `.env` o respaldos pertenecientes a validadores activos. La configuración de un nodo público deberá generarse localmente siguiendo la documentación del release que la acompañe.
+El chain spec incluye el bootnode público `/ip4/2.29.189.232/tcp/30336/p2p/12D3KooWLG3kjYJoZXLyjnrCQ7TKUX8XVPY31FhLkEg6MuEHiNkv`. Puedes usar el bootnode del chain spec o pasar esa multiaddr a `--bootnodes`. No copies como bootnode los endpoints RPC WSS ni las direcciones `127.0.0.1` internas.
+
+## Sincronización y modo validador
+
+Para sincronizar, configura una ruta de datos persistente con `--base-path`, abre solo los puertos P2P que necesites y mantén RPC administrativo en loopback o detrás de una red privada autenticada. Verifica `system_chain`, `chain_getBlockHash(0)`, `state_getRuntimeVersion` y el estado de sincronización antes de registrar claves de sesión.
+
+Ejecutar un nodo no lo convierte en validador. Para operar como validador también necesitas claves de sesión bajo tu custodia, saldo RTS vinculado y una llamada `Staking.validate` aceptada; la elección se confirma en el conjunto activo de Session.
+
+No reutilices las claves ni los directorios de datos del operador que creó el release. Nunca compartas seeds, keystores ni claves privadas.

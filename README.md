@@ -1,35 +1,25 @@
 # RECCNETWORK Node
 
-Repositorio público de distribución y verificación del nodo RECCNETWORK.
+Repositorio oficial de código y distribución del cliente de RECCNETWORK.
 
-## Estado de publicación
+## Estado de red y publicación
 
-A fecha de 2026-12-26 se publica el artefacto de runtime V109 que coincide byte a byte con el código WASM activo verificado en la red. Este archivo **no es el ejecutable del nodo** y no basta por sí solo para instalar ni operar un nodo.
+Comprobado el 27 de diciembre de 2026: los RPC Substrate principal y alternativo informan `specVersion 110`, comparten génesis `0xb2fcd91f3a771dfe516305a6550b2d057df5e5a044c496c2fe9179881271cf6d`, y el `:code` activo coincide con el runtime V110 publicado. La preventa RTS está abierta; el detalle y calendario están en [las notas de V110](releases/v1.1.0/release-notes.md).
 
-Todavía no se publica aquí un binario oficial del nodo, una versión oficial del ejecutable, ni un paquete de código fuente V109 reproducible. El registro de compilación disponible declara que no se recuperó la fuente exacta que produjo V109. La fuente del workspace actual no coincide con los hashes registrados al compilarlo. Consulta [`source/README.md`](source/README.md) y las notas de [V1.0.0](releases/v1.0.0/release-notes.md).
+El release `v1.1.0` incluye el cliente Linux x86_64, el chain spec de génesis verificada, el runtime Wasm V110, checksums y el bundle de código RECC necesario para reconstruir el cliente. El WASM es el runtime ejecutado por la cadena; no es el binario del nodo.
 
-No se debe interpretar el nombre `v1.0.0` de este directorio como versión del ejecutable del nodo. Es el primer expediente de publicación de este repositorio; no declara un release instalable del nodo.
+## Conexión P2P
+
+El chain spec v1.1.0 publica el bootnode verificado `/ip4/2.29.189.232/tcp/30336/p2p/12D3KooWLG3kjYJoZXLyjnrCQ7TKUX8XVPY31FhLkEg6MuEHiNkv`. El servicio corre como nodo full no validador, tiene su propia identidad P2P y RPC solo en loopback. No uses las direcciones loopback de validadores internos como bootnodes públicos.
 
 ## Verificación
 
-- Huella del bloque génesis observada mediante `chain_getBlockHash(0)` en `https://substrate.reccnetwork.com`: [`releases/v1.0.0/genesis-hash.txt`](releases/v1.0.0/genesis-hash.txt).
-- Hash SHA-256 del runtime publicado: [`releases/v1.0.0/checksums.sha256`](releases/v1.0.0/checksums.sha256).
-- Notas, alcance y limitaciones: [`releases/v1.0.0/release-notes.md`](releases/v1.0.0/release-notes.md).
-
-Para comprobar el runtime descargado desde la raíz de este repositorio:
+Verifica el paquete con el archivo `checksums.sha256` adjunto al release:
 
 ```sh
-sha256sum -c releases/v1.0.0/checksums.sha256
+sha256sum -c checksums.sha256
 ```
 
-La verificación de SHA-256 confirma que el archivo descargado coincide con el hash publicado; no acredita por sí sola el origen de la fuente ni convierte el runtime en un binario ejecutable del nodo.
+Consulta [instalación](docs/installation.md), [actualización](docs/upgrade.md), [reversión](docs/rollback.md), [chain spec](chainspec/mainnet/README.md), [fuente V110](source/v110/README.md) y [notas del release](releases/v1.1.0/release-notes.md).
 
-## Documentación
-
-- [Instalación](docs/installation.md)
-- [Actualización](docs/upgrade.md)
-- [Reversión](docs/rollback.md)
-- [Chain spec](chainspec/mainnet/README.md)
-- [Fuente](source/README.md)
-
-No se incluyen claves, seeds, credenciales, archivos `.env`, configuraciones privadas ni datos operativos de validadores.
+No se incluyen claves, seeds, credenciales, archivos `.env`, keystores ni datos operativos privados de validadores.

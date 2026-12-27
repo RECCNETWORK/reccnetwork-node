@@ -1,0 +1,41 @@
+{
+  "releaseTag": "v1.1.0",
+  "verifiedAtUtc": "2026-12-27T15:43:44Z",
+  "network": {
+    "name": "RECCNETWORK",
+    "genesisHash": "0xb2fcd91f3a771dfe516305a6550b2d057df5e5a044c496c2fe9179881271cf6d",
+    "runtimeSpecVersion": 110,
+    "transactionVersion": 1,
+    "activeRuntimeCodeSha256": "caf9c903713ba87bfae68a534d1a1996c4c54c6e05c7ff43a246cded04c39fe2"
+  },
+  "client": {
+    "version": "1.1.0-6ab53982513",
+    "target": "x86_64-unknown-linux-gnu",
+    "releaseAsset": "reccnetwork-node-linux-x86_64",
+    "bytes": 97724072,
+    "sha256": "6ef97ecb269f3298c80984f0e5c8e27d8278e9db1f12e76cea7cd6f41fc74925"
+  },
+  "chainSpec": {
+    "file": "reccnetwork-mainnet-v110.raw.json",
+    "sha256": "99772289a67fd32a544ae6c133266f127b08a7943a2de8d34e78068bfb4d43a3",
+    "bootnode": "/ip4/2.29.189.232/tcp/30336/p2p/12D3KooWLG3kjYJoZXLyjnrCQ7TKUX8XVPY31FhLkEg6MuEHiNkv"
+  },
+  "source": {
+    "sdkBaseCommit": "6ab53982513b24e03de15736cb45a87e5daa6919",
+    "trackedPatchSha256": "e7f9258ed400b9f80c42e5dad4360d70a71b81dc5671dbd913c691b9ecd0d312",
+    "untrackedPalletsSha256": "083b0f52a99bfe97c9bad66b419a168da66d137a5c434e7b3d94a18f51b89015",
+    "runtimeReproducesActiveArtifactByteForByte": true
+  },
+  "presale": {
+    "status": "open",
+    "startedAtUtc": "2026-12-27T12:14:42.003Z",
+    "bnbSmartChainPaymentEnabled": true,
+    "assetHubPaymentEnabled": true,
+    "escrowAccount": "rT1yCvinLgHAvUcC6B68G5Zet3p3kF5BSw7QY5vXfyB881Dzf",
+    "escrowRts": "50000000"
+  },
+  "bnbBridge": {
+    "vaultDepositsEnabled": true,
+    "walletWithdrawalsAvailable": false
+  }
+}

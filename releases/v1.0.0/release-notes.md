@@ -1,5 +1,7 @@
 # Expediente v1.0.0 — 2026-12-26
 
+**Referencia histórica:** el estado actual de la red es V110. Consulta el [release v1.1.0](../v1.1.0/release-notes.md) para el cliente y runtime actuales.
+
 Este expediente inicial del repositorio **no es un release instalable del ejecutable del nodo**. `v1.0.0` identifica este expediente documental, no una versión de cliente/node.
 
 ## Artefacto incluido

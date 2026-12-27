@@ -2,10 +2,10 @@
 
 ## Cliente del nodo
 
-No hay todavía un binario de nodo oficial publicado aquí; no existe una versión de cliente desde la que se pueda describir una actualización concreta. No reemplaces un ejecutable activo con el runtime WASM de `binaries/`.
+El cliente Linux x86_64 `v1.1.0` se publica en el release de este repositorio. Antes de actualizar, guarda un respaldo de la base de datos y la configuración local; verifica el checksum del nuevo ejecutable y consulta las notas de release. No reemplaces el ejecutable con el runtime WASM de `binaries/`.
 
-Cuando exista un release de cliente, el procedimiento deberá identificar las versiones de origen y destino, plataformas compatibles, checksum del binario, formato de base de datos, cambios de configuración y señales de salud esperadas. Antes de actualizar, conserva un respaldo íntegro de la base de datos y de la configuración local protegida. No subas esos respaldos ni secretos a este repositorio.
+Conserva un respaldo íntegro de la base de datos y de la configuración local protegida antes de actualizar. No subas esos respaldos ni secretos a este repositorio.
 
 ## Runtime de la red
 
-El artefacto V109 publicado coincide con el runtime activo según la verificación documentada. No es una instrucción para volver a enviar `setCode`: instalar el mismo runtime no es una actualización. Cualquier runtime posterior requiere su propio release, revisión y procedimiento de gobierno.
+La red informa actualmente V110. `reccnetwork-runtime-v110-presale.compact.compressed.wasm` coincide con `:code` activo por SHA-256. No vuelvas a enviar `setCode` para instalar el mismo runtime. Las actualizaciones futuras requieren su propio release y una operación de gobernanza autorizada.
