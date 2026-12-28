@@ -23,3 +23,7 @@ Para sincronizar, configura una ruta de datos persistente con `--base-path`, abr
 Ejecutar un nodo no lo convierte en validador. Para operar como validador también necesitas claves de sesión bajo tu custodia, saldo RTS vinculado y una llamada `Staking.validate` aceptada; la elección se confirma en el conjunto activo de Session.
 
 No reutilices las claves ni los directorios de datos del operador que creó el release. Nunca compartas seeds, keystores ni claves privadas.
+
+## Instalación como validador
+
+La guía completa para instalar Ubuntu, verificar hashes, configurar firewall/systemd, sincronizar, generar claves de sesión, vincular RTS y monitorizar/restaurar el nodo está en la [documentación pública de RECCNETWORK](https://github.com/RECCNETWORK/reccnetwork-docs/blob/main/docs/validator-operations.md). El unit systemd de ejemplo versionado está en [`ops/reccnetwork-validator.service`](../ops/reccnetwork-validator.service); cambia el nombre de nodo antes de habilitarlo y conserva RPC en localhost.

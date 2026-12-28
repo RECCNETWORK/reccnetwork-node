@@ -20,6 +20,6 @@ Verifica el paquete con el archivo `checksums.sha256` adjunto al release:
 sha256sum -c checksums.sha256
 ```
 
-Consulta [instalación](docs/installation.md), [actualización](docs/upgrade.md), [reversión](docs/rollback.md), [chain spec](chainspec/mainnet/README.md), [fuente V110](source/v110/README.md) y [notas del release](releases/v1.1.0/release-notes.md).
+Consulta [instalación](docs/installation.md), [guía pública de validadores](https://github.com/RECCNETWORK/reccnetwork-docs/blob/main/docs/validator-operations.md), [unit systemd de ejemplo](ops/reccnetwork-validator.service), [actualización](docs/upgrade.md), [reversión](docs/rollback.md), [chain spec](chainspec/mainnet/README.md), [fuente V110](source/v110/README.md) y [notas del release](releases/v1.1.0/release-notes.md).
 
 No se incluyen claves, seeds, credenciales, archivos `.env`, keystores ni datos operativos privados de validadores.

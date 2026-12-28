@@ -1,0 +1,24 @@
+[Unit]
+Description=RECCNETWORK validator node
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=reccnode
+Group=reccnode
+UMask=0077
+LimitNOFILE=100000
+ExecStart=/usr/local/bin/reccnetwork-node --chain /etc/reccnetwork/reccnetwork-mainnet-v110.raw.json --base-path /var/lib/reccnetwork --name recc-validator-change-me --validator --bootnodes /ip4/2.29.189.232/tcp/30336/p2p/12D3KooWLG3kjYJoZXLyjnrCQ7TKUX8XVPY31FhLkEg6MuEHiNkv --port 30333 --rpc-port 9933 --rpc-methods auto --prometheus-port 9615
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=180
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/reccnetwork
+
+[Install]
+WantedBy=multi-user.target
